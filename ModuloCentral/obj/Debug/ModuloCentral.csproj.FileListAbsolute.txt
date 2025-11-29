@@ -1,0 +1,7 @@
+C:\Users\Alejandro\source\repos\ModuloCentral\ModuloCentral\obj\Debug\ModuloCentral.csproj.AssemblyReference.cache
+C:\Users\Alejandro\source\repos\ModuloCentral\ModuloCentral\obj\Debug\ModuloCentral.csproj.CoreCompileInputs.cache
+C:\Users\Alejandro\source\repos\ModuloCentral\ModuloCentral\bin\Debug\ModuloCentral.exe.config
+C:\Users\Alejandro\source\repos\ModuloCentral\ModuloCentral\bin\Debug\ModuloCentral.exe
+C:\Users\Alejandro\source\repos\ModuloCentral\ModuloCentral\bin\Debug\ModuloCentral.pdb
+C:\Users\Alejandro\source\repos\ModuloCentral\ModuloCentral\obj\Debug\ModuloCentral.exe
+C:\Users\Alejandro\source\repos\ModuloCentral\ModuloCentral\obj\Debug\ModuloCentral.pdb
